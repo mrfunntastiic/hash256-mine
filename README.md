@@ -1,3 +1,5 @@
+#Another Method https://github.com/mrfunntastiic/hash-miner
+
 # HASH256 CLI Miner
 
 CLI miner untuk HASH256 dari `https://hash256.org/mine`.
