@@ -1,4 +1,4 @@
-#Another Method https://github.com/mrfunntastiic/hash-miner
+# Another Method https://github.com/mrfunntastiic/hash-miner
 
 # HASH256 CLI Miner
 
